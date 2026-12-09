@@ -86,7 +86,6 @@ for i in range(1,5):
         letter = chr(65+j)
         val = 65 + (i*(i - 1))//2+j
         print(chr(val),end=" ")
-        
     print()         #Floyd's Triangle (Consecutive letters):
 
 
