@@ -78,7 +78,7 @@ for i in range(1,6):
     for j in range(i):
         val=(i*(i-1))//2+j+1
         print(val,end=" ")
-    print()      #Floyd's Triangle (Consecutive Numbers):
+    print()      #Floyd's Triangle (Consecutive Numbers, Advanced number pattern):
 
 
 for i in range(1,5):
