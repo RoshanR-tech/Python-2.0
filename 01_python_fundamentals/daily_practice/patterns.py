@@ -195,4 +195,4 @@ for i in range(1,6):
     for j in range(i):
         print(f"{val:4}",end=" ")
         val = val*(i-1-j)//(j+1)
-    print()                       #pascal's triangle 
+    print()                       #pascal's triangle pattern  
