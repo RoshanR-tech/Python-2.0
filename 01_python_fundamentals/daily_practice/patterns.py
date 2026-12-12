@@ -185,3 +185,14 @@ for i in range(n-1, 0, -1):
             print(" ", end=" ")
 
     print()                       #butterfly pattern 
+
+
+for i in range(1,6):
+    for j in range(5-i):
+        print(" ",end=" ")
+        
+    val = 1 
+    for j in range(i):
+        print(f"{val:4}",end=" ")
+        val = val*(i-1-j)//(j+1)
+    print()                       #pascal's triangle 
