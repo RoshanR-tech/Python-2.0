@@ -147,3 +147,14 @@ for i in range(1,6):
         val = (i*(i-1))//2+j+1
         print(val,end=" ")
     print()                    #floyd's triangle 
+
+
+for i in range(1,6):
+    for j in range(5-i):
+        print(" ",end=" ")
+    
+    val = 1 
+    for j in range(i):
+        print(f"{val:4}",end=" ")
+        val = val * (i-1-j)//(j+1)
+    print()                    #pascal's triangle 
