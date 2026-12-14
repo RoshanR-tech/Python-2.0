@@ -70,20 +70,20 @@ for i in range(1,6):
 for i in range(1,6):
     for j in range(1,6):
         print(j,end=" ")
-    print()
+    print()                     #square pattern 
 
 
 for i in range(1,6):
     for j in range(1,i+1):
         print(j,end=" ")
-    print()
+    print()                    #basic number triangle 
 
 
 #lev 2 
 for i in range(5,0,-1):
     for j in range(1,i+1):
         print(j,end=" ")
-    print() 
+    print()                   #basic inverted triangle 
 
 
 for i in range(1,6):
@@ -92,7 +92,7 @@ for i in range(1,6):
         
     for j in range(1,i+1):
         print(j,end=" ")
-    print()
+    print()                   #basic pyramid pattern 
 
 
 #lev 3
@@ -103,7 +103,7 @@ for i in range(n):
             print("*",end=" ")
         else: 
             print(" ",end=" ")
-    print()
+    print()                               #Hollow square 
 
 
 n = int (input("Enter a number: "))
@@ -114,7 +114,7 @@ for i in range(n):
         else:
             print(" ",end=" ")
             
-    print()
+    print()                   #x pattern 
 
 
 #lev 4  
