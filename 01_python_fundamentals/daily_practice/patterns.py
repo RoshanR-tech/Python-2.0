@@ -187,6 +187,17 @@ for i in range(n-1, 0, -1):
     print()                       #hollow butterfly pattern 
 
 
+n = int(input("Enter your number: "))
+for i in range(n):
+    for j in range(n):
+        if (i<=j or i+j<=n-1) and (i>=j or i+j>=n-1):
+            print("*",end=" ")
+        else :
+            print(" ",end=" ")
+            
+    print()                     #butterfly pattern
+
+
 for i in range(1,6):
     for j in range(5-i):
         print(" ",end=" ")
