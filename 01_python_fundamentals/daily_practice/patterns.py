@@ -184,7 +184,7 @@ for i in range(n-1, 0, -1):
         else:
             print(" ", end=" ")
 
-    print()                       #butterfly pattern 
+    print()                       #hollow butterfly pattern 
 
 
 for i in range(1,6):
