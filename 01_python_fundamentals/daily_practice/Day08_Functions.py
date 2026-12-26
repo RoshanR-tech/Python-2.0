@@ -1,5 +1,6 @@
 def welcome():
     print("Python 2.0")
+    print("Welocome to day 8 of python 2.0")
 welcome()              #basic function calling 
 
 
