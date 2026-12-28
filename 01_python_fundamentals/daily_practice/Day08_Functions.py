@@ -18,3 +18,15 @@ def about_me():
     print("Get better at programming")
     
 about_me()
+
+
+def addition():
+    print(2+2)
+def subtraction():
+    print(5-2)
+def multiplication():
+    print(2*2)
+    
+addition()
+subtraction()
+multiplication()
