@@ -10,3 +10,11 @@ def welcome():
 welcome()             
 welcome()
 welcome()            #function is called thrice , so it prints everything thrice 
+
+
+def about_me():
+    print("Roshan.R")
+    print("CSE")
+    print("Get better at programming")
+    
+about_me()
