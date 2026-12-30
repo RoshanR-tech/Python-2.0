@@ -25,8 +25,8 @@ def addition():
 def subtraction():
     print(5-2)
 def multiplication():
-    print(2*2)
+    print(2*2)          
     
 addition()
 subtraction()
-multiplication()
+multiplication()              #basic math using function calling
