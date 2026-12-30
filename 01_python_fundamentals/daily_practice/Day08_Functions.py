@@ -17,7 +17,7 @@ def about_me():
     print("CSE")
     print("Get better at programming")
     
-about_me()
+about_me()            #personal information 
 
 
 def addition():
