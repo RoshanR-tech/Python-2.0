@@ -1,5 +1,5 @@
 name = "Roshan"
-age = 21
+age = 20
 print(name)
 print(age)
 
