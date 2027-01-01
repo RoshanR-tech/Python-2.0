@@ -48,10 +48,12 @@ sub()                    #output depends on the order of function calling
 
 n = int(input("enter your number: "))
 def pos():
-    if n >=0 :
+    if n > 0 :
         print("Positive")
-    else :
+    elif n<0 :
         print("negative")
+    else :
+        print("Zero")
         
 pos()
 def eve():
@@ -64,4 +66,4 @@ eve()
 def sqr():
     print(n*n)
     
-sqr()               #number analyser 
+sqr()              #number analyser 
