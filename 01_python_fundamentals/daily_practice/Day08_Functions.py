@@ -30,3 +30,17 @@ def multiplication():
 addition()
 subtraction()
 multiplication()              #basic math using function calling
+
+
+n=int(input("enter a number: "))
+m = int(input("enter a number: "))
+def add():
+    print(n+m)
+def sub():
+    print(n-m)
+def mul():
+    print(n*m)
+
+mul()
+add()
+sub()                    #output depends on the order of function calling 
