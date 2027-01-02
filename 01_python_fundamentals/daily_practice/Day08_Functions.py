@@ -67,3 +67,33 @@ def sqr():
     print(n*n)
     
 sqr()              #number analyser 
+
+
+def tot():
+    count = 0
+    total = 0
+    while count < 5:
+        n = int(input("Enter your marks: "))
+        count += 1
+        total += n
+    print(total)
+    return total, count
+
+
+def avg(total, count):
+    avg = total / count
+    print(f"{avg:.2f}")
+    return avg
+
+
+def res(avg):
+    if avg >= 35:
+        print("pass")
+    else:
+        print("fail")
+
+
+total, count = tot()
+average = avg(total, count)
+res(average)                         #Student marks system
+
