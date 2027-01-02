@@ -95,5 +95,5 @@ def res(avg):
 
 total, count = tot()
 average = avg(total, count)
-res(average)                         #Student marks system
+res(average)                         #Student marks analysis system 
 
